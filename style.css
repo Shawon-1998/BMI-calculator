@@ -1,0 +1,50 @@
+body{
+  background-color:;
+}
+.styleUi{
+ margin: auto;
+  border: 2px solid black;
+  border-radius: 15px;
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  background-image: url("https://cdn.pixabay.com/photo/2025/06/10/09/26/cliffs-9651766_640.png");
+}
+.secondUi,.thirdUi,.fourthUi,.thirdInput2,.thirdInput3,.fourthInput2,.fourthInput3,.secondInput2,.secondInput3{
+  display: none;
+}
+.firstError,.secondError{
+  height: 30px;
+  color:navy;
+  
+}
+.firstBtn,.secondBtn{
+  border: 2px solid black;
+  background:none ;
+  color: black;
+  font-size: 13px;
+  transition: all 0.5s;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 10px;
+}
+.firstBtn:hover,.secondBtn:hover{
+  color: white;
+}
+
+.firstBtn:before,.secondBtn:before{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+ 
+  background:black;
+  z-index: -1;
+  border-radius: 50% 50% 0 0;
+  height: 0%;
+  transition: all 0.5s;
+}
+.firstBtn:hover:before,.secondBtn:hover:before{
+  height: 190%;
+}
